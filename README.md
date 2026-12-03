@@ -1,6 +1,6 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-# Name: MALENI M
-# Register Number:212223040110
+# Name: NIJANTH K
+# Register Number:212223042186
 # AIM:
 To solve Implementation of Classical Planning Algorithm using python.
 
